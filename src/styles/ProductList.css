@@ -1,0 +1,16 @@
+.product-list-container {
+    margin-bottom: 20px;
+}
+
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+}

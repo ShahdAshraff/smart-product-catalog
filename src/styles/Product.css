@@ -1,0 +1,69 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #ccc;
+    max-width: 400px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.container.in-stock {
+    border-left: 4px solid #4CAF50;
+}
+
+.container.out-of-stock {
+    border-left: 4px solid #f44336;
+}
+
+.container p {
+    margin: 5px 0;
+}
+
+.status-text {
+    font-weight: bold;
+}
+
+.status-text.in-stock {
+    color: #4CAF50;
+}
+
+.status-text.out-of-stock {
+    color: #f44336;
+}
+
+.product-actions {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.btn-toggle {
+    flex: 1;
+    padding: 6px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-toggle:hover {
+    background-color: #1976D2;
+}
+
+.btn-delete {
+    flex: 1;
+    padding: 6px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background-color: #d32f2f;
+}

@@ -1,0 +1,49 @@
+.app-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.loading-container {
+  padding: 50px;
+  text-align: center;
+}
+
+.filter-buttons {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  margin: 0 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #ddd;
+  color: black;
+}
+
+.filter-btn.active {
+  color: white;
+}
+
+.filter-btn.all.active {
+  background-color: #2196F3;
+}
+
+.filter-btn.in-stock.active {
+  background-color: #4CAF50;
+}
+
+.filter-btn.out-of-stock.active {
+  background-color: #f44336;
+}
+
+.filter-btn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,56 @@
+.product-form {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f5f5f5;
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-field input,
+.form-field select {
+    padding: 8px;
+}
+
+.form-field input[type="text"] {
+    width: 200px;
+}
+
+.form-field input[type="number"] {
+    width: 100px;
+}
+
+.form-field select {
+    width: 150px;
+}
+
+.form-field.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.btn-submit {
+    padding: 8px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #45a049;
+}
